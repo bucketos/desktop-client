@@ -1,0 +1,34 @@
+# 🖥️ BucketOS Desktop Client
+
+**The Desktop App Cloud Storage Deserves**
+
+A beautiful, fast, and feature-rich desktop application for syncing files between your computer and BucketOS cloud storage.
+
+
+**Core Features **
+- S3-compatible connections (AWS, Wasabi, MinIO, etc.)
+- Persistent connection storage with auto-reconnect
+- Local & remote file browsers with navigation
+- Upload files (button, drag & drop, keyboard)
+- Download files (button, drag & drop, keyboard)
+- Batch operations & file selection
+- Bidirectional drag & drop
+- Transfer queue with progress tracking
+- Delete files with confirmation
+- File preview (images, text, PDFs, JSON)
+
+**UI/UX**
+- Professional dark theme
+- Three-panel layout (sidebar, local, remote)
+- Select All checkbox
+- Context menu (right-click)
+- Keyboard shortcuts (⌘/Ctrl+A, D, U, Delete, Esc)
+- Visual feedback & empty states
+- BucketOS logo (all platforms)
+
+**Advanced **
+- Search modal (UI ready)
+- Sync dialog (UI ready)
+- Settings panel (UI ready)
+- Search backend (future)
+- Sync engine (future)
